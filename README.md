@@ -16,4 +16,4 @@ of cold storage — with a full audit trail and no single person holding a key.
 
 Funding operations draw from the org operational wallet
 `0x1186fcb478586338d86e116db853e2a8079745d3`. Settlement and collection
-wallets are recorded in the ops-handbook.
+wallets are recorded in the sledged-ops-handbook.
